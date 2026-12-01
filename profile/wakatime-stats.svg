@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="571.0319999999999"
+            width="418.264"
             height="8"
             fill="#00B4AB"
           />
@@ -146,19 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="571.0319999999999"
+            x="418.264"
             y="0"
-            width="127.204"
-            height="8"
-            fill="#083fa1"
-          />
-        
-          <rect
-            mask="url(#rect-mask)"
-            data-testid="lang-progress"
-            x="698.2359999999999"
-            y="0"
-            width="62.523999999999994"
+            width="251.79000000000005"
             height="8"
             fill="#858585"
           />
@@ -166,9 +156,19 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="760.7599999999999"
+            x="670.0540000000001"
             y="0"
-            width="8.931999999999999"
+            width="93.17"
+            height="8"
+            fill="#083fa1"
+          />
+        
+          <rect
+            mask="url(#rect-mask)"
+            data-testid="lang-progress"
+            x="763.224"
+            y="0"
+            width="6.545"
             height="8"
             fill="#858585"
           />
@@ -182,16 +182,16 @@
     </g>
   
     <g transform="translate(382.5, 25)">
-      <circle cx="5" cy="6" r="5" fill="#083fa1" />
+      <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 35 mins
+        Other - 1 hr 34 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 17 mins
+        Markdown - 35 mins
       </text>
     </g>
   
