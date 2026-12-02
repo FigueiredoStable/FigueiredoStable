@@ -1,8 +1,8 @@
 
       <svg
         width="800"
-        height="140"
-        viewBox="0 0 800 140"
+        height="165"
+        viewBox="0 0 800 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -138,7 +138,17 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="418.264"
+            width="502.656"
+            height="8"
+            fill="#858585"
+          />
+        
+          <rect
+            mask="url(#rect-mask)"
+            data-testid="lang-progress"
+            x="502.656"
+            y="0"
+            width="194.194"
             height="8"
             fill="#00B4AB"
           />
@@ -146,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="418.264"
+            x="696.85"
             y="0"
-            width="251.79000000000005"
+            width="51.744"
             height="8"
             fill="#858585"
           />
@@ -156,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="670.0540000000001"
+            x="748.594"
             y="0"
-            width="93.17"
+            width="12.936"
             height="8"
             fill="#083fa1"
           />
@@ -166,39 +176,46 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="763.224"
+            x="761.5300000000001"
             y="0"
-            width="6.545"
+            width="8.47"
             height="8"
-            fill="#858585"
+            fill="#d1dbe0"
           />
         
       
     <g transform="translate(25, 25)">
-      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
+      <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart - 2 hrs 37 mins
+        Other - 6 hrs 24 mins
       </text>
     </g>
   
     <g transform="translate(382.5, 25)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 1 hr 34 mins
+        Dart - 2 hrs 28 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
-      <circle cx="5" cy="6" r="5" fill="#083fa1" />
+      <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 35 mins
+        Bash - 39 mins
       </text>
     </g>
   
     <g transform="translate(382.5, 50)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Bash - 2 mins
+        Markdown - 9 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 75)">
+      <circle cx="5" cy="6" r="5" fill="#d1dbe0" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        INI - 6 mins
       </text>
     </g>
   
