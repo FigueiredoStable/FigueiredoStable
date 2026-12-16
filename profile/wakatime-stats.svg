@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="439.67"
+            width="326.55699999999996"
             height="8"
             fill="#858585"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="439.67"
+            x="326.55699999999996"
             y="0"
-            width="131.593"
+            width="215.75400000000002"
             height="8"
             fill="#0060ac"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="571.263"
+            x="542.3109999999999"
             y="0"
-            width="118.041"
+            width="187.726"
             height="8"
             fill="#cb171e"
           />
@@ -166,28 +166,28 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="689.3040000000001"
+            x="730.0369999999999"
             y="0"
-            width="50.435"
+            width="21.483"
             height="8"
-            fill="#00B4AB"
+            fill="#858585"
           />
         
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="739.739"
+            x="751.5199999999999"
             y="0"
-            width="29.26"
+            width="16.709"
             height="8"
-            fill="#858585"
+            fill="#00B4AB"
           />
         
       
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 6 hrs 1 min
+        Other - 2 hrs 43 mins
       </text>
     </g>
   
@@ -201,21 +201,21 @@
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        YAML - 1 hr 37 mins
+        YAML - 1 hr 34 mins
       </text>
     </g>
   
     <g transform="translate(382.5, 50)">
-      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
+      <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart - 41 mins
+        Bash - 10 mins
       </text>
     </g>
   
     <g transform="translate(25, 75)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Bash - 24 mins
+        Dart - 8 mins
       </text>
     </g>
   
