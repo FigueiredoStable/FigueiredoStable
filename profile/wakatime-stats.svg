@@ -138,17 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="326.55699999999996"
-            height="8"
-            fill="#858585"
-          />
-        
-          <rect
-            mask="url(#rect-mask)"
-            data-testid="lang-progress"
-            x="326.55699999999996"
-            y="0"
-            width="215.75400000000002"
+            width="281.897"
             height="8"
             fill="#0060ac"
           />
@@ -156,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="542.3109999999999"
+            x="281.897"
             y="0"
-            width="187.726"
+            width="245.322"
             height="8"
             fill="#cb171e"
           />
@@ -166,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="730.0369999999999"
+            x="527.219"
             y="0"
-            width="21.483"
+            width="190.575"
             height="8"
             fill="#858585"
           />
@@ -176,32 +166,42 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="751.5199999999999"
+            x="717.7940000000001"
             y="0"
-            width="16.709"
+            width="28.105"
+            height="8"
+            fill="#858585"
+          />
+        
+          <rect
+            mask="url(#rect-mask)"
+            data-testid="lang-progress"
+            x="745.8990000000001"
+            y="0"
+            width="21.868"
             height="8"
             fill="#00B4AB"
           />
         
       
     <g transform="translate(25, 25)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 2 hrs 43 mins
-      </text>
-    </g>
-  
-    <g transform="translate(382.5, 25)">
       <circle cx="5" cy="6" r="5" fill="#0060ac" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         XML - 1 hr 48 mins
       </text>
     </g>
   
-    <g transform="translate(25, 50)">
+    <g transform="translate(382.5, 25)">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         YAML - 1 hr 34 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 50)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Other - 1 hr 13 mins
       </text>
     </g>
   
