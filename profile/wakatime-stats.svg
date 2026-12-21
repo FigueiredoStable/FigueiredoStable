@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="590.59"
+            width="603.9879999999999"
             height="8"
             fill="#858585"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="590.59"
+            x="603.9879999999999"
             y="0"
-            width="68.761"
+            width="61.677"
             height="8"
             fill="#555555"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="659.351"
+            x="665.665"
             y="0"
-            width="43.813"
+            width="39.347"
             height="8"
             fill="#f34b7d"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="703.164"
+            x="705.012"
             y="0"
-            width="37.730000000000004"
+            width="37.345"
             height="8"
             fill="#d1dbe0"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="740.894"
+            x="742.357"
             y="0"
-            width="15.169"
+            width="15.092"
             height="8"
             fill="#cb171e"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="756.063"
+            x="757.449"
             y="0"
-            width="14.014000000000001"
+            width="12.550999999999998"
             height="8"
             fill="#292929"
           />
@@ -197,7 +197,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 13 hrs 18 mins
+        Other - 15 hrs 9 mins
       </text>
     </g>
   
@@ -218,14 +218,14 @@
     <g transform="translate(382.5, 50)">
       <circle cx="5" cy="6" r="5" fill="#d1dbe0" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        INI - 51 mins
+        INI - 56 mins
       </text>
     </g>
   
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        YAML - 20 mins
+        YAML - 22 mins
       </text>
     </g>
   
