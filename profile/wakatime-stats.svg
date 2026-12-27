@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="416.87800000000004"
+            width="437.976"
             height="8"
             fill="#858585"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="416.87800000000004"
+            x="437.976"
             y="0"
-            width="178.024"
+            width="165.319"
             height="8"
             fill="#555555"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="594.902"
+            x="603.295"
             y="0"
-            width="96.48100000000001"
+            width="96.789"
             height="8"
             fill="#f34b7d"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="691.383"
+            x="700.084"
             y="0"
-            width="30.415"
+            width="28.413"
             height="8"
             fill="#d1dbe0"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="721.798"
+            x="728.497"
             y="0"
-            width="12.936"
+            width="13.706"
             height="8"
             fill="#3178c6"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="734.734"
+            x="742.203"
             y="0"
-            width="12.243"
+            width="13.013"
             height="8"
             fill="#237346"
           />
@@ -196,49 +196,49 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="746.9770000000001"
+            x="755.216"
             y="0"
-            width="10.934"
+            width="10.472000000000001"
             height="8"
-            fill="#cb171e"
+            fill="#292929"
           />
         
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="757.9110000000001"
+            x="765.688"
             y="0"
-            width="9.856"
+            width="1.155"
             height="8"
-            fill="#292929"
+            fill="#cb171e"
           />
         
       
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 14 hrs 28 mins
+        Other - 14 hrs 17 mins
       </text>
     </g>
   
     <g transform="translate(382.5, 25)">
       <circle cx="5" cy="6" r="5" fill="#555555" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C - 6 hrs 10 mins
+        C - 5 hrs 23 mins
       </text>
     </g>
   
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ - 3 hrs 21 mins
+        C++ - 3 hrs 9 mins
       </text>
     </g>
   
     <g transform="translate(382.5, 50)">
       <circle cx="5" cy="6" r="5" fill="#d1dbe0" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        INI - 1 hr 3 mins
+        INI - 55 mins
       </text>
     </g>
   
@@ -257,16 +257,16 @@
     </g>
   
     <g transform="translate(25, 100)">
-      <circle cx="5" cy="6" r="5" fill="#cb171e" />
+      <circle cx="5" cy="6" r="5" fill="#292929" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        YAML - 22 mins
+        JSON - 20 mins
       </text>
     </g>
   
     <g transform="translate(382.5, 100)">
-      <circle cx="5" cy="6" r="5" fill="#292929" />
+      <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JSON - 20 mins
+        YAML - 2 mins
       </text>
     </g>
   
